@@ -16,7 +16,7 @@ const bootstrap = async ()=>{
     controllerHandler(app)
     database_connection();
     app.listen(process.env.PORT || 3000, () => {
-        console.log(`🚀 Server ready at http://localhost:${process.env.PORT}`);
+        console.log(`🚀 Server ready at https://leadhunters-backend.onrender.com:${process.env.PORT}`);
     });
 }
 
