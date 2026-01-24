@@ -1,17 +1,26 @@
 import 'dotenv/config';
 import express from 'express';
 
-
+import cors from 'cors';
 import { database_connection } from './DB/connection.js';
 import controllerHandler from './utils/router-handler.utils.js';
 
+const corsOptions = { 
+  origin: [
+    // 'https://leadhunters-frontend.onrender.com',
+    'http://localhost:5173',
+  ],
+  methods: ['POST'],
+//   allowedHeaders: ['Content-Type', 'Authorization',"accesstoken"],
+//   exposedHeaders: ['Content-Type', 'Authorization'],
+  credentials: false, }
 
 
 const bootstrap = async ()=>{
     const app = express();
 
     app.use(express.json());
-
+    app.use(cors(corsOptions));
 
     controllerHandler(app)
     database_connection();
