@@ -7,8 +7,9 @@ import controllerHandler from './utils/router-handler.utils.js';
 
 const corsOptions = { 
   origin: [
-    // 'https://leadhunters-frontend.onrender.com',
-    'http://localhost:5173',
+    process.env.CORS_ORIGIN,
+    process.env.CORS_FRONTEND,
+    process.env.CORS_VERCEL
   ],
   methods: ['POST'],
 //   allowedHeaders: ['Content-Type', 'Authorization',"accesstoken"],
