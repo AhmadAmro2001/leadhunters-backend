@@ -26,7 +26,7 @@ export const sendEmailService = async ({to,subject,html,attachments=[]})=>{
         const info = await transporter.sendMail({
             from:`${process.env.APP_EMAIL}  `,
             to,
-            cc:[process.env.ADHAM,process.env.OMAR,process.env.YEHYA,process.env.MAZEN,process.env.ZIAD,process.env.YOUSEF],
+            cc:[process.env.ADHAM,process.env.OMAR,process.env.YEHYA,process.env.MAZEN,process.env.ZIAD,process.env.YOUSEF,process.env.BORIO],
             subject,
             html,
             attachments
