@@ -9,7 +9,9 @@ const corsOptions = {
   origin: [
     process.env.CORS_ORIGIN,
     process.env.CORS_FRONTEND,
-    process.env.CORS_VERCEL
+    process.env.CORS_VERCEL,
+    process.env.CORS_DOMAIN,
+    process.env.CORS_DOMAIN_2
   ],
   methods: ['POST'],
 //   allowedHeaders: ['Content-Type', 'Authorization',"accesstoken"],
